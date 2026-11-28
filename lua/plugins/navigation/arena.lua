@@ -18,6 +18,22 @@ arena.setup({
 
             utils.split_vertical(buffer_name)
         end,
+        ["<CR>"] = function(win)
+            if win == nil then
+                return
+            end
+
+            local current = win:current()
+            win:close()
+
+            if current == nil or current.bufnr == nil then
+                return
+            end
+
+            local info = vim.fn.getbufinfo(current.bufnr)[1]
+            vim.api.nvim_set_current_buf(current.bufnr)
+            vim.fn.cursor(info.lnum, 0)
+        end,
     },
     algorithm = {
         recency_factor = 1,
