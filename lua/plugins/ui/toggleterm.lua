@@ -1,4 +1,6 @@
-require("toggleterm").setup({
+local toggleterm = require("toggleterm")
+
+toggleterm.setup({
     size = nil,
     direction = "float",
     open_mapping = [[G]],
@@ -12,3 +14,7 @@ require("toggleterm").setup({
         },
     },
 })
+
+vim.keymap.set("n", "<leader>gt", function()
+    toggleterm.exec("gotest")
+end, { desc = "Run gotest" })
