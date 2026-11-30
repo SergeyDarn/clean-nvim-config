@@ -258,11 +258,6 @@ require("plugins.code")
 --
 vim.pack.add({
     --
-    -- Recent files with frecency algorithm
-    --
-    gh("dzfrias/arena.nvim"),
-
-    --
     -- Quickly go to any part of the screen
     --
     gh("folke/flash.nvim"),
