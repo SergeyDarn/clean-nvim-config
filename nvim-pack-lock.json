@@ -224,6 +224,10 @@
         "yazi.nvim": {
             "rev": "4791a1d4f53bb34e20e3b4207b8ba239d8e8ee36",
             "src": "https://github.com/mikavilpas/yazi.nvim"
+        },
+        "zig.vim": {
+            "rev": "73c2ffe85081993017efcee4d22d623eb0a6bc32",
+            "src": "https://codeberg.org/ziglang/zig.vim"
         }
     }
 }

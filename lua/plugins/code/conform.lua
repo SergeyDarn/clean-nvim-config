@@ -19,6 +19,8 @@ require("conform").setup({
             toml = true,
             python = true,
             rust = true,
+            zig = true,
+            zon = true,
         }
 
         -- Skip any window currently in Neovim diff mode (including working-tree files in Diffview)

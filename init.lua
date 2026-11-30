@@ -245,6 +245,11 @@ vim.pack.add({
     gh("theHamsta/nvim-dap-virtual-text"),
     { src = gh("igorlfs/nvim-dap-view"), version = vim.version.range("1.*") },
     gh("leoluz/nvim-dap-go"),
+
+    --
+    -- Zig
+    --
+    "https://codeberg.org/ziglang/zig.vim",
 })
 require("plugins.code")
 

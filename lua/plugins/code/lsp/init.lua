@@ -31,3 +31,8 @@ for name, server in pairs(servers) do
     vim.lsp.config(name, server)
     vim.lsp.enable(name)
 end
+
+--
+-- Zig has a separate configuration because Mason can't pull nightly releases
+--
+require("plugins.code.lsp.zig")
