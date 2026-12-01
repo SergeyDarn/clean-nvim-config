@@ -1,5 +1,5 @@
 vim.keymap.set("n", "<leader>a", function()
-    Snacks.picker.recent()
+    Snacks.picker.recent({ layout = "select" })
 end, { desc = "Recent Files" })
 
 vim.keymap.set("n", "/", function()
