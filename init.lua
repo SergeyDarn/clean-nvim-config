@@ -88,11 +88,6 @@ vim.pack.add({
     gh("brenoprata10/nvim-highlight-colors"),
 
     --
-    -- Conveniet plugin for tabing out of a quote or a bracket
-    --
-    gh("abecodes/tabout.nvim"),
-
-    --
     -- Undo tree
     --
     gh("jiaoshijie/undotree"),
