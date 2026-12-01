@@ -2,7 +2,10 @@ local ls = require("luasnip")
 local fmt = require("luasnip.extras.fmt").fmt
 local rep = require("luasnip.extras").rep
 
-ls.setup({})
+ls.setup({
+    delete_check_events = "TextChanged",
+    store_selection_keys = "",
+})
 
 local function strFromArgs(args)
     if args == nil or args[1] == nil or args[1][1] == nil then

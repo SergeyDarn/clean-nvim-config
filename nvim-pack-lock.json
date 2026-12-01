@@ -9,10 +9,6 @@
             "rev": "28fe6e822ae344544c379d60fcb13c9519a1f08a",
             "src": "https://github.com/stevearc/aerial.nvim"
         },
-        "arena.nvim": {
-            "rev": "9ebbf55b4f0e3815e3caf3264cc1a2721b5111e9",
-            "src": "https://github.com/dzfrias/arena.nvim"
-        },
         "arrow.nvim": {
             "rev": "e8c435dadf88c2e915a09f772c04c8438d4b1d38",
             "src": "https://github.com/SergeyDarn/arrow.nvim"

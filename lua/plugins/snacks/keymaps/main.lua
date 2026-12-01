@@ -1,3 +1,7 @@
+vim.keymap.set("n", "<leader>a", function()
+    Snacks.picker.recent()
+end, { desc = "Recent Files" })
+
 vim.keymap.set("n", "/", function()
     Snacks.picker.lines({ layout = "ivy_split" })
 end, { desc = "Search Current File" })
