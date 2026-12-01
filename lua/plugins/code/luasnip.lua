@@ -3,7 +3,12 @@ local fmt = require("luasnip.extras.fmt").fmt
 local rep = require("luasnip.extras").rep
 
 ls.setup({
-    delete_check_events = "TextChanged",
+    -- End the snippet session if the cursor moves outside the snippet region
+    region_check_events = "CursorMoved,CursorHold,InsertEnter",
+    -- Delete snippet state if the text is deleted or you leave insert mode
+    delete_check_events = "TextChanged,InsertLeave",
+    -- Set to false to prevent jumping back into old snippets
+    history = false,
     store_selection_keys = "",
 })
 
