@@ -67,6 +67,7 @@ local function handle_lsp_attach(event)
     end
 
     map("<leader>cr", vim.lsp.buf.rename, "Rename")
+    map("gt", vim.lsp.buf.type_definition, "Type Definition")
 
     --- @class vim.lsp.util.open_floating_preview.Opts
     local WINDOW_CONFIG = {
