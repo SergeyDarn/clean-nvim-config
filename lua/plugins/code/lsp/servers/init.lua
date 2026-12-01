@@ -38,6 +38,9 @@ return {
     },
     vue_ls = {},
 
+    -- Debugger for zig
+    codelldb = {},
+
     -- Style formatters
     stylua = {},
     goimports = {},

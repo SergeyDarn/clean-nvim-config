@@ -1,9 +1,36 @@
 local dap = require("dap")
 local dapView = require("dap-view")
 
-dapView.setup({})
+dapView.setup({
+    windows = {
+        terminal = {
+            hide = true,
+        },
+    },
+})
 require("nvim-dap-virtual-text").setup({})
 require("dap-go").setup({})
+
+dap.adapters.codelldb = {
+    type = "server",
+    port = "${port}",
+    executable = {
+        command = vim.fn.stdpath("data") .. "/mason/bin/codelldb",
+        args = { "--port", "${port}" },
+    },
+}
+
+dap.configurations.zig = {
+    {
+        name = "Launch",
+        type = "codelldb",
+        request = "launch",
+        program = "${workspaceFolder}/zig-out/bin/${workspaceFolderBasename}",
+        cwd = "${workspaceFolder}",
+        stopOnEntry = false,
+        args = {},
+    },
+}
 
 vim.keymap.set("n", "<leader>dv", dapView.toggle, { desc = "Debug: open view" })
 vim.keymap.set("n", "<leader>b", dap.toggle_breakpoint, { desc = "Debug: Toggle breakpoint" })
