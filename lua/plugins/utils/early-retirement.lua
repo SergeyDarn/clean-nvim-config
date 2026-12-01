@@ -6,9 +6,9 @@ require("early-retirement").setup({
     --
     ignoreUnsavedChangesBufs = false,
     --
-    -- Don't ignore last buffer (alternate file)
+    -- Ignore last buffer (alternate file)
     --
-    ignoreAltFile = false,
+    ignoreAltFile = true,
     --
     -- When a file is deleted, for example via an external program, delete the
     -- associated buffer as well. Requires Neovim >= 0.10.
