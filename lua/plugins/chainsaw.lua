@@ -1,6 +1,16 @@
 local chainsaw = require("chainsaw")
+local logs = require("chainsaw.config.log-statements-data")
 
-chainsaw.setup({})
+chainsaw.setup({
+    logStatements = vim.tbl_deep_extend("keep", logs.logStatements, {
+        variableLog = {
+            zig = 'std.pring.debug("{{marker}} {{var}}: {s}", .{{{var}}});',
+        },
+        emojiLog = {
+            zig = 'std.pring.debug("{{marker}} {{emoji}}", .{});',
+        },
+    }),
+})
 
 vim.keymap.set("n", "<leader>ll", function()
     chainsaw.variableLog()
