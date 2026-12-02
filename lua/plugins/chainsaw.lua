@@ -4,10 +4,10 @@ local logs = require("chainsaw.config.log-statements-data")
 chainsaw.setup({
     logStatements = vim.tbl_deep_extend("keep", logs.logStatements, {
         variableLog = {
-            zig = 'std.pring.debug("{{marker}} {{var}}: {s}", .{{{var}}});',
+            zig = 'std.print.debug("{{marker}} {{var}}: {s}\n", .{{{var}}});',
         },
         emojiLog = {
-            zig = 'std.pring.debug("{{marker}} {{emoji}}", .{});',
+            zig = 'std.print.debug("{{marker}} {{emoji}}\n", .{});',
         },
     }),
 })
