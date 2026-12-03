@@ -40,6 +40,13 @@ end
 
 -- stylua: ignore
 ls.add_snippets("go", {
+    ls.snippet("utils", fmt(
+[[
+errc "github.com/SergeyDarn/go-utils/errorcolor"
+"github.com/SergeyDarn/go-utils/json"
+logc "github.com/SergeyDarn/go-utils/logcolor"
+]]
+    , {}, {}), { key = "utils" }),
     -- Enum
     ls.snippet(
         "enum",
