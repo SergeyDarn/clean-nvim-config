@@ -44,6 +44,8 @@ ls.add_snippets("go", {
 [[
 errc "github.com/SergeyDarn/go-utils/errorcolor"
 "github.com/SergeyDarn/go-utils/json"
+"github.com/SergeyDarn/go-utils/color"
+testc "github.com/SergeyDarn/go-utils/test"
 logc "github.com/SergeyDarn/go-utils/logcolor"
 ]]
     , {}, {}), { key = "utils" }),
