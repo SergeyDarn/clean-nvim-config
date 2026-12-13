@@ -17,6 +17,10 @@ vim.keymap.set("n", "gr", function()
     Snacks.picker.lsp_references()
 end, { desc = "LSP: References" })
 
+vim.keymap.set("n", "gt", function()
+    Snacks.picker.lsp_type_definitions()
+end, { desc = "LSP: Type Definitions" })
+
 vim.keymap.set("n", "gI", function()
     Snacks.picker.lsp_implementations()
 end, { desc = "LSP: Implementations" })
