@@ -6,7 +6,7 @@
             "version": "2.0.0 - 3.0.0"
         },
         "aerial.nvim": {
-            "rev": "28fe6e822ae344544c379d60fcb13c9519a1f08a",
+            "rev": "2f9fb98946b915c327e6d918508af53d59d9952a",
             "src": "https://github.com/stevearc/aerial.nvim"
         },
         "arrow.nvim": {
@@ -27,15 +27,15 @@
             "src": "https://github.com/mluders/comfy-line-numbers.nvim"
         },
         "conform.nvim": {
-            "rev": "016802de402556da54c36bd7359b441266b01cdd",
+            "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
             "src": "https://github.com/stevearc/conform.nvim"
         },
         "diffview-plus.nvim": {
-            "rev": "fae72d6c981075dce2e0f946f002382ce0cb44e1",
+            "rev": "fc4438ab0be5a9c0f7d7e739be065a6ba73e0d39",
             "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
         },
         "fff": {
-            "rev": "eb584015bb6bb77a3f93e84520a8e47379ab8435",
+            "rev": "00999514be020a3b5236131849c85206681cbf72",
             "src": "https://github.com/dmtrKovalenko/fff"
         },
         "fidget.nvim": {
@@ -47,7 +47,7 @@
             "src": "https://github.com/folke/flash.nvim"
         },
         "gitsigns.nvim": {
-            "rev": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
+            "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
             "src": "https://github.com/lewis6991/gitsigns.nvim"
         },
         "grug-far.nvim": {
@@ -71,7 +71,7 @@
             "src": "https://github.com/nvim-lualine/lualine.nvim"
         },
         "markview.nvim": {
-            "rev": "a6dbc5a4a4828b474c81fbcec11546cbd9000e3b",
+            "rev": "120f9a1811e61859e3c68d7b0eae474068b41b95",
             "src": "https://github.com/OXY2DEV/markview.nvim"
         },
         "mason-lspconfig.nvim": {
@@ -119,7 +119,7 @@
             "src": "https://github.com/chrisgrieser/nvim-chainsaw"
         },
         "nvim-dap": {
-            "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+            "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
             "src": "https://github.com/mfussenegger/nvim-dap"
         },
         "nvim-dap-go": {
@@ -127,7 +127,7 @@
             "src": "https://github.com/leoluz/nvim-dap-go"
         },
         "nvim-dap-view": {
-            "rev": "bfaf50b3f513f78d8ab3e5fe02128dda05be4945",
+            "rev": "9006e21a7a7fe6e9d9f2543e714f49a829a729d1",
             "src": "https://github.com/igorlfs/nvim-dap-view",
             "version": "1.0.0 - 2.0.0"
         },
@@ -144,11 +144,11 @@
             "src": "https://github.com/brenoprata10/nvim-highlight-colors"
         },
         "nvim-lspconfig": {
-            "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
+            "rev": "679e0746bcc04d523235fe5c3af5a11bd5edf75d",
             "src": "https://github.com/neovim/nvim-lspconfig"
         },
         "nvim-treesitter": {
-            "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+            "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
             "src": "https://github.com/nvim-treesitter/nvim-treesitter",
             "version": "'main'"
         },
@@ -170,7 +170,7 @@
             "src": "https://github.com/wsdjeg/rooter.nvim"
         },
         "snacks.nvim": {
-            "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+            "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
             "src": "https://github.com/folke/snacks.nvim"
         },
         "sqlite.lua": {
@@ -190,11 +190,11 @@
             "src": "https://github.com/Wansmer/treesj"
         },
         "trouble.nvim": {
-            "rev": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
+            "rev": "2013559c707ee997a205b29fb21cdde058bb9ad7",
             "src": "https://github.com/folke/trouble.nvim"
         },
         "undotree": {
-            "rev": "ae312c61558ee41316e992d3bae3afea2a77f62c",
+            "rev": "3fa4a39342f328f08695167c498f08d5fdb9d078",
             "src": "https://github.com/jiaoshijie/undotree"
         },
         "vim-be-better": {
@@ -214,11 +214,11 @@
             "src": "https://github.com/gbprod/yanky.nvim"
         },
         "yazi.nvim": {
-            "rev": "4791a1d4f53bb34e20e3b4207b8ba239d8e8ee36",
+            "rev": "a669e3fd2207483fcd7ded4431a5b1efa8eb55ba",
             "src": "https://github.com/mikavilpas/yazi.nvim"
         },
         "zig.vim": {
-            "rev": "73c2ffe85081993017efcee4d22d623eb0a6bc32",
+            "rev": "1a7203c9986c56a6e872b74569780181f6e5e2e8",
             "src": "https://codeberg.org/ziglang/zig.vim"
         }
     }
