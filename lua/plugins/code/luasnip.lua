@@ -8,8 +8,8 @@ ls.setup({
     -- Delete snippet state if the text is deleted or you leave insert mode
     delete_check_events = "TextChanged,InsertLeave",
     -- Set to false to prevent jumping back into old snippets
-    history = false,
-    store_selection_keys = "",
+    history = nil,
+    store_selection_keys = nil,
 })
 
 local function strFromArgs(args)
