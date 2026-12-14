@@ -6,28 +6,6 @@ local function handle_lsp_detach(event)
 
     vim.lsp.buf.clear_references()
     vim.api.nvim_clear_autocmds({ group = "kickstart-lsp-highlight", buffer = event.buf })
-
-    --
-    -- Stop the lsp after all the buffers with it are closed
-    -- (Primarily neededfor lua-lsp that eats up more than 1gb of ram
-    --  + there are multiple of them - 1 per lua project
-    --  + sometimes they duplicate too)
-    --
-    local other_buffers = vim.tbl_filter(function(buf)
-        return (buf ~= event.buf) and vim.api.nvim_buf_is_valid(buf)
-    end, vim.tbl_keys(client.attached_buffers))
-
-    if #other_buffers == 0 then
-        --
-        -- Defer slightly to avoid race conditions during buffer wipes or reloads
-        -- + a second double check to make sure that there's really no buffers that need the lsp
-        --
-        vim.defer_fn(function()
-            if #client.attached_buffers == 0 then
-                client:stop()
-            end
-        end, 500)
-    end
 end
 
 --
