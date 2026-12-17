@@ -37,6 +37,8 @@ vim.list_extend(ensure_installed, {
     "tree-sitter-cli",
     -- Debugger for zig
     "codelldb",
+    -- Debugger for go
+    "delve",
 
     -- Style formatters
     "stylua",
