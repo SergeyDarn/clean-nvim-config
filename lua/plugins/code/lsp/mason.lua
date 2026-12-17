@@ -33,6 +33,17 @@ require("mason-lspconfig").setup({
 --
 local servers = require("plugins.code.lsp.servers")
 local ensure_installed = vim.tbl_keys(servers or {})
-vim.list_extend(ensure_installed, {})
+vim.list_extend(ensure_installed, {
+    -- Debugger for zig
+    "codelldb",
+
+    -- Style formatters
+    "stylua",
+    "goimports",
+    "gofumpt",
+    "prettier",
+    "prettierd",
+    "taplo",
+})
 
 require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
