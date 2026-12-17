@@ -12,7 +12,7 @@ require("plugins.code.lsp.workplace_diagnostics")
 require("fidget").setup({})
 
 --
--- Show errors and warnings inline
+-- How to show code errors and warnings
 --
 vim.diagnostic.config({
     underline = false,
