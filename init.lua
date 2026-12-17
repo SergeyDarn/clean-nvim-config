@@ -3,6 +3,12 @@
 --
 vim.loader.enable()
 
+--
+-- Enable ui v2
+-- (needed at least for tiny cmd)
+--
+require("vim._core.ui2").enable({})
+
 local function gh(repo)
     return "https://github.com/" .. repo
 end
@@ -136,11 +142,9 @@ vim.pack.add({
     gh("folke/which-key.nvim"),
 
     --
-    -- Change UI for cmdline + search + (?) notifications
-    -- + some UNWANTED LSP changes too
+    -- Cmdline in the middle of the screen
     --
-    gh("MunifTanjim/nui.nvim"),
-    gh("folke/noice.nvim"),
+    gh("rachartier/tiny-cmdline.nvim"),
 
     --
     -- Nice todos (inline highlighting + Snacks search)
@@ -292,7 +296,9 @@ vim.pack.add({
 
     --
     -- Neovim tips
+    -- (depends on nui.nvim)
     --
+    gh("MunifTanjim/nui.nvim"),
     gh("saxon1964/neovim-tips"),
 
     --

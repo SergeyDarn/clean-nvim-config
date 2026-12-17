@@ -102,10 +102,6 @@
             "rev": "1339a0da1ff59fab8cfc07661ef92aa8c7d07f79",
             "src": "https://github.com/saxon1964/neovim-tips"
         },
-        "noice.nvim": {
-            "rev": "7bfd942445fb63089b59f97ca487d605e715f155",
-            "src": "https://github.com/folke/noice.nvim"
-        },
         "nui.nvim": {
             "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
             "src": "https://github.com/MunifTanjim/nui.nvim"
@@ -176,6 +172,10 @@
         "sqlite.lua": {
             "rev": "50092d60feb242602d7578398c6eb53b4a8ffe7b",
             "src": "https://github.com/kkharji/sqlite.lua"
+        },
+        "tiny-cmdline.nvim": {
+            "rev": "7f5696b0478c1643db4a401fa78ccefb153645cd",
+            "src": "https://github.com/rachartier/tiny-cmdline.nvim"
         },
         "todo-comments.nvim": {
             "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
