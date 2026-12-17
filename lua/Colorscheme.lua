@@ -3,7 +3,7 @@ local Colorscheme = {
     _highlights = {},
 
     THEME_CATPPUCCIN = "catppuccin",
-    CATPPUCCIN_PASTEL = "catppuccin_red",
+    THEME_GITHUB_PASTEL = "github_pastel",
     THEME_GITHUB = "github",
     colors = {
         PASTEL_ORANGE = "#E0B991",
@@ -33,9 +33,9 @@ Colorscheme.colors = vim.tbl_extend("keep", Colorscheme.colors, {
 })
 
 Colorscheme.themes = {
-    Colorscheme.CATPPUCCIN_PASTEL,
-    Colorscheme.THEME_CATPPUCCIN,
+    Colorscheme.THEME_GITHUB_PASTEL,
     Colorscheme.THEME_GITHUB,
+    Colorscheme.THEME_CATPPUCCIN,
 }
 
 --
@@ -92,10 +92,10 @@ function Colorscheme:_build()
         self
             :_addCommonHl()
             :_addKeywordHl(self.colors.PURPLE)
-            :_addStringHl(self.colors.GREEN)
-            :_addFunctionHl(self.colors.BLUE)
 
             -- Same as Github
+            :_addStringHl(self.colors.GREEN)
+            :_addFunctionHl(self.colors.BLUE)
             :_addConstHl(self.colors.PEACH)
             :_addSimpleTypeHl(self.colors.PEACH)
             :_addModuleHl(self.colors.PEACH)
@@ -109,10 +109,10 @@ function Colorscheme:_build()
         self
             :_addCommonHl()
             :_addKeywordHl(self.colors.RED)
-            :_addStringHl(self.colors.BLUE)
-            :_addFunctionHl(self.colors.PURPLE)
 
             -- Same as Catppuccin
+            :_addStringHl(self.colors.GREEN)
+            :_addFunctionHl(self.colors.BLUE)
             :_addConstHl(self.colors.PEACH)
             :_addSimpleTypeHl(self.colors.PEACH)
             :_addModuleHl(self.colors.PEACH)
@@ -121,14 +121,14 @@ function Colorscheme:_build()
         return
     end
 
-    if self:getTheme() == self.CATPPUCCIN_PASTEL then
+    if self:getTheme() == self.THEME_GITHUB_PASTEL then
         -- stylua: ignore
         self
             :_addCommonHl()
             :_addKeywordHl(self.colors.LIGHT_PINK)
+
             :_addStringHl(self.colors.PASTEL_GREEN)
             :_addFunctionHl(self.colors.BLUE)
-
             :_addModuleHl(self.colors.PASTEL_ORANGE)
             :_addConstHl(self.colors.PASTEL_ORANGE)
             :_addSimpleTypeHl(self.colors.PASTEL_ORANGE)
